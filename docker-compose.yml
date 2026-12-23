@@ -1,0 +1,6 @@
+services:
+  level5:
+     build: ./
+     ports:
+       - 9000:9000
+    
